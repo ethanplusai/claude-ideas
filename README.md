@@ -1,6 +1,6 @@
 # /ideas for Claude Code
 
-> **This has been replaced by the [memory skill](https://github.com/ethanplusai/skills/tree/main/plugins/memory)** in [ethanplusai/skills](https://github.com/ethanplusai/skills). It captures ideas the same way, plus decisions and next steps, and keeps them in [Anywhere](https://anywr.ai) so every agent you use can see them. This repo stays up so existing links keep working, but it won't get updates.
+> **This has been replaced by the `memory` skill** in [ethanplusai/skills](https://github.com/ethanplusai/skills), which is [Anywhere's own skill](https://github.com/ethanplusai/anywhere/tree/main/skill). It captures ideas the same way, plus decisions and next steps, and keeps them in [Anywhere](https://anywr.ai) so every agent you use can see them. This repo stays up so existing links keep working, but it won't get updates.
 
 A custom slash command that lets you capture ideas on the fly while working with Claude Code — without breaking your flow.
 
