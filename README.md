@@ -1,5 +1,7 @@
 # /ideas for Claude Code
 
+> **This has moved to [ethanplusai/skills](https://github.com/ethanplusai/skills/tree/main/plugins/ideas),** where I keep all my skills. Install ideas from there, and open issues and pull requests there too. This repo stays up so existing links keep working, but it won't get updates.
+
 A custom slash command that lets you capture ideas on the fly while working with Claude Code — without breaking your flow.
 
 Think of it like a sticky note for your codebase. You're mid-task, an idea hits you, you type `/ideas build a client portal`, and Claude stashes it and keeps working. No context switch. No lost thought.
